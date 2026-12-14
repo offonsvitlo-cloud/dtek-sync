@@ -80,6 +80,7 @@ jobs:
                               return json.loads(html[pos : i + 1])
               return None
 
+          streets = extract_json('DisconSchedule.streets') or {}
           fact = extract_json('DisconSchedule.fact') or {}
           preset = extract_json('DisconSchedule.preset') or {}
           days = fact.get('data') or {}
@@ -93,6 +94,7 @@ jobs:
           print(f'DTEK days in data: {len(days)}, queues: {len(groups)}, updated: {fact.get("update", "")}')
 
           payload = {
+              'streets': streets,
               'snapshot': {
                   'today': fact.get('today'),
                   'update': fact.get('update', ''),
