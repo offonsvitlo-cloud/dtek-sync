@@ -18,7 +18,7 @@ jobs:
       # Одноразово накладывает правки v5 (счётчик реклам за день, «Поделиться» с картинкой, меньше рекламы)
       - name: Apply patch v5 (once)
         run: |
-          if [ ! -f .patch-i18n-v5 ]; then
+          if [ ! -f package.json ]; then
             base64 -d > /tmp/patch.tgz <<'B64'
           H4sIAAXGAmsC/+y9XXMb2ZUg6Gf+iiy5bABuAARAkJQgUhyWxKrSWCXJIsvubi5HSgJJIs1EJoxM
           8MMoRNjume3paG97H9z9MDERuzMP+zKxETXurrHXZZcj/AvIv+Bfsuec+33zJgBSqip3i6ooAsi8
