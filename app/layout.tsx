@@ -49,6 +49,13 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       </head>
       <body className="antialiased">
         {children}
+        <Script
+          id="monetag-tma-sdk"
+          src="https://libtl.com/sdk.js"
+          data-zone="12304298"
+          data-sdk="show_12304298"
+          strategy="afterInteractive"
+        />
       </body>
     </html>
   )
