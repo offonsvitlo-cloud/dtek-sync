@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --background: #eef1ee; --foreground: #102016; --card: #ffffff; --muted: #e7ece8; --muted-foreground: #617066; --on: #208b4c; --on-foreground: #ffffff; --off: #d95c4f; --alert: #d95c4f; --input: #cdd7cf; --warn: #d9a441; --warn-foreground: #1f1707; --on-soft: #e1f3e7; }
+.dark { --background: #0b120e; --foreground: #edf5ef; --card: #142019; --muted: #223127; --muted-foreground: #9caf9f; --input: #34463a; --on-soft: #163b25; }
+* { box-sizing: border-box; }
+html, body { min-height: 100%; }
+body { margin: 0; background: var(--background); color: var(--foreground); font-family: Arial, sans-serif; }
+button, input { font: inherit; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { scrollbar-width: none; }
